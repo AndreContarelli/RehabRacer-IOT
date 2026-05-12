@@ -34,6 +34,6 @@ Telas do Jogo
 
 O jogo contará com um menu principal para iniciar, pausar e reiniciar, uma tela de jogo para cada uma das três fases e uma tela de resultado ao final. A estrutura será direta e atenderá ao que o projeto pede.
 
-Tecnologia
+Tecnologias
 
 O jogo será desenvolvido em libGDX com organização modular. A parte mais importante será o CadenciaManager, que abstrairá a origem do input e poderá receber tanto eventos de teclado quanto dados de um sensor IoT real, tornando a futura integração com a bicicleta ergométrica simples e sem grandes refatorações no restante do código.
